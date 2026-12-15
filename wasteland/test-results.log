@@ -1,0 +1,21 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+1 life=20 towers=3 scrap=99
+2 life=20 towers=4 scrap=128
+3 life=20 towers=5 scrap=107
+4 life=20 towers=6 scrap=117
+5 life=20 towers=7 scrap=151
+6 life=20 towers=8 scrap=165
+7 life=20 towers=9 scrap=188
+8 life=20 towers=10 scrap=164
+9 life=20 towers=10 scrap=174
+10 life=20 towers=10 scrap=199
+11 life=20 towers=10 scrap=266
+12 life=20 towers=10 scrap=262
+13 life=20 towers=10 scrap=243
+14 life=20 towers=10 scrap=308
+15 life=20 towers=10 scrap=378
+failures=0
+
+Android debug APK (arm64-v8a, x86_64) apksigner verify v2 PASS, v3 PASS
+SHA256 14eb083a34e940fb09942270268330d81d5560eff52b30cfaff92d67c203ce17
